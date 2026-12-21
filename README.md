@@ -203,16 +203,3 @@ https://github.com/nh-nijam
 
 </div>
 
-## 👨‍💻 About Me
-- Frontend Developer
-- Full Stack Web Developer
-- React.js & Next.js Developer
-- TypeScript Developer
-- Node.js & Express.js Developer
-- MongoDB Database Developer
-- REST API Development
-- Responsive Web Design
-
-I build scalable, responsive, and user-friendly
-web applications using modern technologies.
-
