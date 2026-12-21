@@ -137,13 +137,15 @@ I have experience working with modern JavaScript technologies, frontend developm
 
 ---
 
+
 # 📈 Contribution Graph
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nh-nijam&theme=tokyo-night"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nh-nijam&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
+
 
 ---
 
@@ -151,9 +153,10 @@ I have experience working with modern JavaScript technologies, frontend developm
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=nh-nijam&theme=algolia&no-frame=true&margin-w=15&margin-h=15"/>
+<img width="100%" src="https://github-trophies.vercel.app/?username=nh-nijam&theme=algolia&no-frame=true&margin-w=15"/>
 
 </div>
+
 
 ---
 
