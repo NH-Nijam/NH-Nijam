@@ -4,7 +4,7 @@
 
 # 👋 Hi, I'm MD Nijam Hossen
 
-### 🚀 Full Stack MERN Developer
+### 🚀 Full Stack Developer
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=MERN+Stack+Developer;React+Developer;Next.js+Developer;Node.js+Developer;Express.js;MongoDB;Building+Modern+Web+Applications;Open+To+Freelance+Projects" />
 
