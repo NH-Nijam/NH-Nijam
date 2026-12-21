@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:050816,25:063B46,55:087E8B,80:2563EB,100:7C3AED&text=MD%20Nijam%20Hossen&fontSize=52&fontColor=FFFFFF&fontAlignY=40&desc=Full%20Stack%20Web%20Developer&descSize=19&descAlignY=60&animation=twinkling&stroke=00F5D4&strokeWidth=1"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:00B4D8,35:0077B6,70:3A0CA3,100:7209B7&text=MD%20Nijam%20Hossen&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Web%20Developer&descSize=20&descAlignY=58&animation=fadeIn&section=header"/>
 
 # 👋 Hi, I'm MD Nijam Hossen
 
