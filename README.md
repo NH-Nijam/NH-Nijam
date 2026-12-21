@@ -202,3 +202,17 @@ https://github.com/nh-nijam
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2C5364,100:0F2027"/>
 
 </div>
+
+## 👨‍💻 About Me
+- Frontend Developer
+- Full Stack Web Developer
+- React.js & Next.js Developer
+- TypeScript Developer
+- Node.js & Express.js Developer
+- MongoDB Database Developer
+- REST API Development
+- Responsive Web Design
+
+I build scalable, responsive, and user-friendly
+web applications using modern technologies.
+
