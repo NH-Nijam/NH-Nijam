@@ -1,12 +1,12 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0F2027,50:203A43,100:2C5364&text=MD%20Nijam%20Hossen&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20MERN%20Developer&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0F2027,50:203A43,100:2C5364&text=MD%20Nijam%20Hossen&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58"/>
 
 # 👋 Hi, I'm MD Nijam Hossen
 
 ### 🚀 Full Stack Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=MERN+Stack+Developer;React+Developer;Next.js+Developer;Node.js+Developer;Express.js;MongoDB;Building+Modern+Web+Applications;Open+To+Freelance+Projects" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=MERN+Stack+Developer;React+Developer;Next.js+Developer;Node.js+Developer;Express.js;MongoDB;NestJs;Building+Modern+Web+Applications;Open+To+Freelance+Projects" />
 
 <br>
 
