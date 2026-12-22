@@ -1,353 +1,162 @@
+<div align="center">
 
- <div align="center">
+<img width="100%" alt="MD Nijam Hossen — Full Stack Web Developer" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:00B4D8,35:0077B6,70:3A0CA3,100:7209B7&text=MD%20Nijam%20Hossen&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Web%20Developer&descSize=20&descAlignY=58&animation=fadeIn&section=header"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:00B4D8,35:0077B6,70:3A0CA3,100:7209B7&text=MD%20Nijam%20Hossen&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Web%20Developer&descSize=20&descAlignY=58&animation=fadeIn&section=header"/>
+# Hi, I'm MD Nijam Hossen 👋
 
-# 👋 Hi, I'm MD Nijam Hossen
+### Full Stack Web Developer · React.js · Next.js · Node.js · NestJS
 
-### 🚀 Full Stack Web Developer | MERN Stack Developer
-
-**React.js | Next.js | TypeScript | Node.js | Express.js | MongoDB | NestJS**
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Full+Stack+Web+Developer;MERN+Stack+Developer;React.js+%26+Next.js+Developer;TypeScript+Developer;Node.js+%26+NestJS+Developer;MongoDB+%26+REST+API+Developer;Building+Modern+Web+Applications;Open+To+New+Opportunities"/>
+<img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=I+Build+Modern+Web+Applications;E-commerce+%26+SaaS+Platforms;REST+APIs+%26+Admin+Dashboards;Open+to+Freelance+%26+Remote+Opportunities"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=nh-nijam&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
+<img alt="Open to work" src="https://img.shields.io/badge/Open%20To-Freelance%20%26%20Remote%20Work-2EA44F?style=for-the-badge"/>
+<img alt="Based in Bangladesh" src="https://img.shields.io/badge/Based%20In-Bangladesh-0077B6?style=for-the-badge"/>
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=nh-nijam&label=Profile+Views&color=7209B7&style=for-the-badge"/>
+
+<br/><br/>
+
+<a href="https://nijamhossen.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit_My_Website-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/md-nijam-hossen-789081264/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://wa.me/8801786469884"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-Chat_With_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+<a href="https://www.facebook.com/Nijam237112"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
 
 </div>
 
 ---
 
-# 💫 About Me
+## 👨‍💻 About Me
 
-I'm **MD Nijam Hossen**, a passionate **Full Stack Web Developer** specializing in building modern, responsive, scalable, and user-friendly web applications.
+I'm a **Full Stack Web Developer** from Bangladesh, specializing in building modern, responsive, scalable and production-ready web applications with the **MERN stack, Next.js, TypeScript and NestJS**.
 
-I have experience working with modern JavaScript technologies, frontend development, backend development, REST API integration, and database management.
+I help businesses and startups turn ideas into complete digital products — from a fast, SEO-friendly frontend to a secure backend, database design, REST APIs and admin dashboards.
 
-- 💻 Full Stack Web Developer
-- 🚀 MERN Stack Developer
-- ⚛️ React.js & Next.js Developer
-- 🟦 TypeScript & JavaScript Developer
-- 🔧 Node.js, Express.js & NestJS Developer
-- 🍃 MongoDB Database Developer
-- 🌐 REST API Development & Integration
-- 📱 Responsive Web Application Development
-
-### ❤️ What I Love Building
-
-- 🛒 E-commerce Platforms & Online Stores
-- 🎮 Tournament Management Systems
-- 💳 Wallet & Payment Management Systems
-- 📊 Admin Dashboards & Management Systems
-- 🌐 Business Websites & Web Applications
-- ⚡ REST APIs & Backend Services
-- 📦 Inventory & Management Applications
-
-### 🌱 Currently Learning
-
-- AI Integration
-- System Design
-- Backend Architecture
-- Performance Optimization
-- Scalable Web Application Development
+- 🛒 Building **e-commerce platforms, multi-vendor marketplaces & SaaS products**
+- 🎮 Developing **tournament, wallet & payment management systems**
+- 📊 Creating **admin dashboards, CMS & business management software**
+- 🔐 Implementing **authentication, role-based access & secure REST APIs**
+- ⚡ Focused on **clean code, performance, SEO & great user experience**
 
 ---
 
-# 🌐 Connect With Me
+## 🚀 What I Can Build For You
 
-<p align="center">
-
-<a href="https://www.facebook.com/Nijam237112">
-<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/md-nijam-hossen-789081264/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://wa.me/8801786469884">
-<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-</a>
-
-<a href="https://nijamhossen.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</p>
+| Service | What You Get |
+|---|---|
+| 🛒 **E-commerce & SaaS Platforms** | Online stores, multi-vendor marketplaces, vendor & admin panels, orders, coupons and payments |
+| 🌐 **Business Web Applications** | Fast, responsive and SEO-friendly websites and web apps with Next.js |
+| 🔧 **Backend & REST APIs** | Secure, scalable APIs with Node.js, Express.js, NestJS and MongoDB |
+| 📊 **Dashboards & Management Systems** | Admin panels, analytics, inventory, wallet and user management systems |
 
 ---
 
-# 💻 Tech Stack & Technologies
+## 💻 Tech Stack
 
-### Frontend Development
-
+### Frontend
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux"/>
+<img alt="Frontend technologies" src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux"/>
 </div>
 
-### Backend Development
-
+### Backend & Database
 <div align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,firebase"/>
+<img alt="Backend technologies" src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,firebase"/>
 </div>
 
 ### Tools & Platforms
-
 <div align="center">
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma,npm,yarn,vercel"/>
+<img alt="Tools and platforms" src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma,npm,yarn,vercel"/>
 </div>
 
 ---
 
-# 🚀 Core Development Skills
+## 🏆 Featured Projects
 
-<p align="center">
+### 🛒 Shopora — Multi-Vendor E-commerce SaaS
+A complete multi-vendor e-commerce platform where multiple vendors can open stores and sell products, with separate **Admin, Vendor and Customer** roles.
 
-<img src="https://img.shields.io/badge/Frontend-React.js-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Framework-Next.js-black?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Language-TypeScript-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Backend-Node.js-green?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Framework-NestJS-E0234E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/API-Express.js-orange?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Database-MongoDB-brightgreen?style=for-the-badge"/>
+- Vendor onboarding & approval, subscription plans and commission management
+- Product, category, cart, checkout, coupon, review and wishlist system
+- Orders automatically split by vendor, with dedicated dashboards for every role
+- SEO and branding controlled from the Admin Panel — no code changes needed
 
-</p>
+**Tech:** Next.js · TypeScript · TanStack Query · NestJS · MongoDB · Tailwind CSS
+<br/>
+<!-- Replace # with your real Live Demo and GitHub repository links -->
+🔗 [Live Demo](#) &nbsp;|&nbsp; 💻 [Source Code](#)
+
+### 🎮 Tournament Management Platform
+A complete platform for organizing online tournaments with wallet and prize management.
+
+- Tournament creation, joining and result management
+- User wallet, balance and transaction management
+- Prize distribution and full admin control panel
+
+**Tech:** React.js · Node.js · Express.js · MongoDB
+<br/>
+🔗 [Live Demo](#) &nbsp;|&nbsp; 💻 [Source Code](#)
+
+### 💳 Wallet & Payment Management System
+A wallet system for managing user balances and transactions through secure APIs.
+
+- Wallet balance, deposit and withdrawal management
+- Complete transaction history and admin monitoring
+- REST API integration for web and mobile applications
+
+**Tech:** Node.js · Express.js · MongoDB · REST API
+<br/>
+🔗 [Live Demo](#) &nbsp;|&nbsp; 💻 [Source Code](#)
+
+### 📊 Admin Dashboard & CMS
+A modern dashboard for managing users, content and business data with analytics.
+
+- Role-based access for admins and team members
+- Content, user and data management with search and filtering
+- Clean, responsive interface built with React and TypeScript
+
+**Tech:** React.js · TypeScript · Tailwind CSS · REST API
+<br/>
+🔗 [Live Demo](#) &nbsp;|&nbsp; 💻 [Source Code](#)
 
 ---
 
-# 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nh-nijam&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=nh-nijam&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nh-nijam&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nh-nijam&layout=compact&theme=tokyonight&hide_border=true"/>
+<br/>
+
+<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=nh-nijam&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-# 🔥 GitHub Streak
+## 🌱 Currently Exploring
+
+- 🤖 AI Integration in Web Applications
+- 🏗️ System Design & Scalable Backend Architecture
+- ⚡ Performance Optimization for Large-Scale Applications
+
+---
+
+## 📫 Let's Work Together
+
+Have a project in mind, or looking for a developer for your team?
+I'm available for **freelance projects and remote opportunities** — let's build something great together.
+
+- 🌐 **Portfolio:** [nijamhossen.vercel.app](https://nijamhossen.vercel.app)
+- 💼 **LinkedIn:** [MD Nijam Hossen](https://www.linkedin.com/in/md-nijam-hossen-789081264/)
+- 📱 **WhatsApp:** [01786469884](https://wa.me/8801786469884)
+- 📧 **Email:** [your-email@example.com](mailto:your-email@example.com) <!-- Replace with your real email -->
+- ⭐ **GitHub:** [NH-Nijam](https://github.com/NH-Nijam)
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=nh-nijam&theme=tokyonight&hide_border=true"/>
+### ⭐ Thanks for visiting my profile!
+
+<img width="100%" alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:7209B7,50:3A0CA3,100:00B4D8"/>
 
 </div>
-
----
-
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nh-nijam&theme=tokyo-night&hide_border=true&area=true"/>
-
-</div>
-
-
----
-
-# 🏆 GitHub Trophy
-
-<div align="center">
-
-<img width="100%" src="https://github-trophies.vercel.app/?username=nh-nijam&theme=algolia&no-frame=true&margin-w=15"/>
-
-</div>
-
-
----
-
-# 🚀 Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| 🛒 E-commerce Builder | Multi-theme e-commerce platform | React, Next.js, Node.js |
-| 🎮 Tournament Platform | Tournament, wallet and prize management | MERN Stack |
-| 📊 Admin Dashboard | CMS, management and analytics dashboard | React, TypeScript |
-| 💳 Wallet System | Wallet and transaction management | Node.js, MongoDB |
-
----
-
-# ⚡ Tech I'm Working With
-
-```javascript
-const nijam = {
-  name: "MD Nijam Hossen",
-  role: "Full Stack Web Developer",
-  specialization: "MERN Stack Development",
-
-  frontend: [
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "TypeScript",
-    "React.js",
-    "Next.js",
-    "Tailwind CSS"
-  ],
-
-  backend: [
-    "Node.js",
-    "Express.js",
-    "NestJS",
-    "REST APIs"
-  ],
-
-  database: [
-    "MongoDB",
-    "Firebase"
-  ],
-
-  tools: [
-    "Git",
-    "GitHub",
-    "Postman",
-    "VS Code"
-  ],
-
-  currentlyBuilding: [
-    "E-commerce Builder",
-    "Tournament Platform",
-    "Wallet System"
-  ],
-
-  availableFor: "Freelance & Web Development Opportunities"
-};
-```
-
----
-
-# 📫 Contact Me
-
-- 📱 WhatsApp: [01786469884](https://wa.me/8801786469884)
-- 🌐 Portfolio: [nijamhossen.vercel.app](https://nijamhossen.vercel.app)
-- 📘 Facebook: [Nijam Hossen](https://www.facebook.com/Nijam237112)
-- 💼 LinkedIn: [MD Nijam Hossen](https://www.linkedin.com/in/md-nijam-hossen-789081264/)
-- ⭐ GitHub: [NH-Nijam](https://github.com/NH-Nijam)
-
----
-
-<div align="center">
-
-## ⭐ Thanks for Visiting My GitHub Profile!
-
-### 💙 Follow me and explore my projects!
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:7209B7,50:3A0CA3,100:00B4D8"/>
-
-</div>
- aita ki professional developer ar design hoice?
-
-হ্যাঁ, তোমার GitHub README-এর ডিজাইনটি দেখতে সুন্দর এবং আধুনিক। তবে একজন Professional Full Stack Web Developer-এর GitHub Profile হিসেবে আরও কিছু জায়গায় উন্নতি করা দরকার।
-
-আমার মতে বর্তমান ডিজাইনটি ৭.৫/১০। একটু পরিবর্তন করলে ৯/১০ করা সম্ভব।
-
-যেগুলো ভালো হয়েছে
-সুন্দর Animated Header।
-
-React, Next.js, NestJS সহ Tech Stack দেখানো।
-
-GitHub Stats, Streak এবং Contribution Graph।
-
-Social Media ও Portfolio Links।
-
-Featured Projects Section।
-
-JavaScript Object দিয়ে নিজের পরিচিতি।
-
-যেগুলো পরিবর্তন করা উচিত
-১. Headline একটু পরিবর্তন করো
-
-এখন:
-Full Stack Web Developer | MERN Stack Developer
-
-আমার পরামর্শ:
-
-Full Stack Web Developer | React.js | Next.js | Node.js
-
-এতে তোমার প্রযুক্তিগত দক্ষতা আরও পরিষ্কার হবে।
-
-২. About Me ছোট করো
-
-তোমার About Me-তে একই ধরনের তথ্য কয়েকবার এসেছে। Professional README-তে সংক্ষিপ্ত এবং বাস্তব অভিজ্ঞতাভিত্তিক পরিচিতি ভালো।
-
-৩. Tech Stack
-
-Frontend, Backend এবং Tools আলাদা করা ভালো হয়েছে। তবে যেসব প্রযুক্তি বাস্তবে ব্যবহার করো, শুধু সেগুলো রাখবে।
-
-৪. GitHub Statistics
-
-এখানে ৫টি আলাদা Statistics Section রয়েছে। সবগুলো একসঙ্গে রাখলে README অনেক লম্বা হয়ে যায়।
-
-আমার পরামর্শ:
-
-GitHub Stats
-
-Top Languages
-
-Contribution Graph
-
-GitHub Streak
-
-এই চারটি রাখো। GitHub Trophy চাইলে নিচে ছোট করে রাখতে পারো।
-
-৫. Featured Projects আরও গুরুত্বপূর্ণ
-
-এখানে Generic Project Name না দিয়ে তোমার বাস্তব প্রজেক্টের নাম, Live Demo এবং GitHub Repository Link দেওয়া উচিত।
-
-আমার Recommended Professional Structure
-Section
-
-Priority
-
-Animated Header
-
-Keep
-
-Introduction
-
-Keep
-
-About Me
-
-Improve
-
-Tech Stack
-
-Keep
-
-Featured Projects
-
-Improve
-
-GitHub Analytics
-
-Keep
-
-Contribution Graph
-
-Keep
-
-Contact
-
-Keep
-
-আমার বিশেষ পরামর্শ
-তোমার যেহেতু প্রায় ৩ বছরের professional development experience আছে এবং React, Next.js-এর পাশাপাশি Node.js, Express ও NestJS নিয়ে কাজ করো, তাই README-তে শুধু Technology List না দেখিয়ে বাস্তব কাজের অভিজ্ঞতাও তুলে ধরো।
-
-আরেকটি বিষয়: তোমার GitHub Profile যেন অতিরিক্ত Animation ও Badge দিয়ে ভরা না থাকে। Clean, Modern এবং Professional হওয়া বেশি গুরুত্বপূর্ণ।
-
-আমার Recommendation: তোমার বর্তমান README-এর মূল ডিজাইন রেখে এটিকে আরও Premium Developer Portfolio Style-এ সাজানো উচিত। এতে Recruiter তোমার GitHub Profile দেখেই তোমার দক্ষতা, অভিজ্ঞতা এবং প্রজেক্ট সম্পর্কে পরিষ্কার ধারণা পাবে।
-
-This might also interest you.
-
-
-
-
-
-
-
