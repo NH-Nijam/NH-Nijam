@@ -1,187 +1,182 @@
- <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:00B4D8,35:0077B6,70:3A0CA3,100:7209B7&text=MD%20Nijam%20Hossen&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Web%20Developer&descSize=20&descAlignY=58&animation=fadeIn&section=header"/>
 
-# 👋 Hi, I'm MD Nijam Hossen
+\<div align="center">
 
-### 🚀 Full Stack Web Developer | MERN Stack Developer
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=280&color=0:00B4D8,35:0077B6,70:3A0CA3,100:7209B7&text=MD%20Nijam%20Hossen&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Web%20Developer&descSize=20&descAlignY=58&animation=fadeIn&section=header](https://capsule-render.vercel.app/api?type=waving\&height=280\&color=0:00B4D8,35:0077B6,70:3A0CA3,100:7209B7\&text=MD%20Nijam%20Hossen\&fontSize=52\&fontColor=FFFFFF\&fontAlignY=38\&desc=Full%20Stack%20Web%20Developer\&descSize=20\&descAlignY=58\&animation=fadeIn\&section=header)"/>
 
-**React.js | Next.js | TypeScript | Node.js | Express.js | MongoDB | NestJS**
+### Building Modern, Scalable & User-Friendly Web Applications
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Full+Stack+Web+Developer;MERN+Stack+Developer;React.js+%26+Next.js+Developer;TypeScript+Developer;Node.js+%26+NestJS+Developer;MongoDB+%26+REST+API+Developer;Building+Modern+Web+Applications;Open+To+New+Opportunities"/>
+**React.js · Next.js · TypeScript · Node.js · Express.js · NestJS · MongoDB**
 
-<br/>
+\<a href="[https://nijamhossen.vercel.app](https://nijamhossen.vercel.app)">
+\<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-8A2BE2?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/md-nijam-hossen-789081264/](https://www.linkedin.com/in/md-nijam-hossen-789081264/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+\<a href="[https://github.com/NH-Nijam](https://github.com/NH-Nijam)">
+\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
-<img src="https://komarev.com/ghpvc/?username=nh-nijam&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
+\<img src="[https://komarev.com/ghpvc/?username=nh-nijam&label=PROFILE%20VIEWS&color=0077B6&style=flat-square](https://komarev.com/ghpvc/?username=nh-nijam\&label=PROFILE%20VIEWS\&color=0077B6\&style=flat-square)"/>
 
-</div>
+\</div>
 
 ---
 
-# 💫 About Me
+## 👨‍💻 About Me
 
-I'm **MD Nijam Hossen**, a passionate **Full Stack Web Developer** specializing in building modern, responsive, scalable, and user-friendly web applications.
+Hi, I'm **MD Nijam Hossen**, a Full Stack Web Developer passionate about building modern, responsive, and scalable web applications.
 
-I have experience working with modern JavaScript technologies, frontend development, backend development, REST API integration, and database management.
+I have professional development experience working with modern JavaScript technologies, creating interactive frontend interfaces, developing backend services, integrating REST APIs, and managing databases.
 
-- 💻 Full Stack Web Developer
-- 🚀 MERN Stack Developer
-- ⚛️ React.js & Next.js Developer
-- 🟦 TypeScript & JavaScript Developer
-- 🔧 Node.js, Express.js & NestJS Developer
-- 🍃 MongoDB Database Developer
+- 💻 Professional Web Development Experience
+- ⚛️ Frontend Development with React.js & Next.js
+- 🟦 Strong experience with JavaScript & TypeScript
+- 🔧 Backend Development with Node.js, Express.js & NestJS
+- 🍃 Database Management with MongoDB
 - 🌐 REST API Development & Integration
-- 📱 Responsive Web Application Development
+- 📱 Responsive and User-Friendly UI Development
+- 🚀 Interested in building scalable software solutions
 
-### ❤️ What I Love Building
+### What I Build
 
 - 🛒 E-commerce Platforms & Online Stores
-- 🎮 Tournament Management Systems
-- 💳 Wallet & Payment Management Systems
 - 📊 Admin Dashboards & Management Systems
-- 🌐 Business Websites & Web Applications
-- ⚡ REST APIs & Backend Services
-- 📦 Inventory & Management Applications
+- 📦 Inventory & Business Management Applications
+- 🎮 Tournament Management Platforms
+- 💳 Wallet & Transaction Management Systems
+- 🌐 Custom Web Applications & REST APIs
 
-### 🌱 Currently Learning
+### Currently Exploring
 
-- AI Integration
-- System Design
-- Backend Architecture
+- Artificial Intelligence Integration
+- System Design & Backend Architecture
+- Scalable Application Development
 - Performance Optimization
-- Scalable Web Application Development
 
 ---
 
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://www.facebook.com/Nijam237112">
-<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/md-nijam-hossen-789081264/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://wa.me/8801786469884">
-<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-</a>
-
-<a href="https://nijamhossen.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-# 💻 Tech Stack & Technologies
+## 🛠️ Technical Skills
 
 ### Frontend Development
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux"/>
-</div>
+\<div align="center">
+
+\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux&perline=8](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux\&perline=8)"/>
+
+\</div>
 
 ### Backend Development
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,firebase"/>
-</div>
+\<div align="center">
 
-### Tools & Platforms
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,firebase&perline=8](https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,firebase\&perline=8)"/>
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma,npm,yarn,vercel"/>
-</div>
+\</div>
 
----
+### Tools & Development Environment
 
-# 🚀 Core Development Skills
+\<div align="center">
 
-<p align="center">
+\<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,figma,npm,yarn,vercel&perline=8](https://skillicons.dev/icons?i=git,github,postman,vscode,figma,npm,yarn,vercel\&perline=8)"/>
 
-<img src="https://img.shields.io/badge/Frontend-React.js-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Framework-Next.js-black?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Language-TypeScript-blue?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Backend-Node.js-green?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Framework-NestJS-E0234E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/API-Express.js-orange?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Database-MongoDB-brightgreen?style=for-the-badge"/>
-
-</p>
+\</div>
 
 ---
 
-# 📊 GitHub Statistics
+## 🚀 Featured Projects
 
-<div align="center">
+\<table> \<tr> \<td width="50%" valign="top">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nh-nijam&show_icons=true&theme=tokyonight&hide_border=true"/>
+### 🛒 E-commerce Builder
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nh-nijam&layout=compact&theme=tokyonight&hide_border=true"/>
+A multi-theme e-commerce platform designed for online businesses.
 
-</div>
+**Technologies:**
+React · Next.js · Node.js · MongoDB
 
----
+\</td> \<td width="50%" valign="top">
 
-# 🔥 GitHub Streak
+### 🎮 Tournament Platform
 
-<div align="center">
+A tournament management system with wallet and prize management functionality.
 
-<img src="https://streak-stats.demolab.com?user=nh-nijam&theme=tokyonight&hide_border=true"/>
+**Technologies:**
+React · Node.js · Express · MongoDB
 
-</div>
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
----
+### 📊 Admin Dashboard
 
+A modern dashboard for business management, CMS, and analytics.
 
-# 📈 Contribution Graph
+**Technologies:**
+React · TypeScript · Tailwind CSS
 
-<div align="center">
+\</td> \<td width="50%" valign="top">
 
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nh-nijam&theme=tokyo-night&hide_border=true&area=true"/>
+### 💳 Wallet Management System
 
-</div>
+A transaction and wallet management application.
 
+**Technologies:**
+Node.js · Express.js · MongoDB
 
----
-
-# 🏆 GitHub Trophy
-
-<div align="center">
-
-<img width="100%" src="https://github-trophies.vercel.app/?username=nh-nijam&theme=algolia&no-frame=true&margin-w=15"/>
-
-</div>
-
+\</td> \</tr> \</table>
 
 ---
 
-# 🚀 Featured Projects
+## 📊 GitHub Analytics
 
-| Project | Description | Technologies |
-|---|---|---|
-| 🛒 E-commerce Builder | Multi-theme e-commerce platform | React, Next.js, Node.js |
-| 🎮 Tournament Platform | Tournament, wallet and prize management | MERN Stack |
-| 📊 Admin Dashboard | CMS, management and analytics dashboard | React, TypeScript |
-| 💳 Wallet System | Wallet and transaction management | Node.js, MongoDB |
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=nh-nijam&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=nh-nijam\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nh-nijam&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=nh-nijam\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+
+\</div>
 
 ---
 
-# ⚡ Tech I'm Working With
+## 🔥 Contribution Streak
+
+\<div align="center">
+
+\<img width="75%" src="[https://streak-stats.demolab.com?user=nh-nijam&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=nh-nijam\&theme=tokyonight\&hide_border=true)"/>
+
+\</div>
+
+---
+
+## 📈 Contribution Activity
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nh-nijam&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nh-nijam\&theme=tokyo-night\&hide_border=true\&area=true)"/>
+
+\</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-trophies.vercel.app/?username=nh-nijam&theme=algolia&no-frame=true&margin-w=10](https://github-trophies.vercel.app/?username=nh-nijam\&theme=algolia\&no-frame=true\&margin-w=10)"/>
+
+\</div>
+
+---
+
+## 💡 Developer Profile
 
 ```javascript
 const nijam = {
   name: "MD Nijam Hossen",
   role: "Full Stack Web Developer",
-  specialization: "MERN Stack Development",
 
   frontend: [
-    "HTML",
-    "CSS",
     "JavaScript",
     "TypeScript",
     "React.js",
@@ -208,34 +203,39 @@ const nijam = {
     "VS Code"
   ],
 
-  currentlyBuilding: [
-    "E-commerce Builder",
-    "Tournament Platform",
-    "Wallet System"
+  interests: [
+    "Full Stack Development",
+    "System Design",
+    "AI Integration",
+    "Scalable Applications"
   ],
 
-  availableFor: "Freelance & Web Development Opportunities"
+  availableFor: "Web Development Opportunities"
 };
 ```
 
 ---
 
-# 📫 Contact Me
+## 🤝 Let's Connect
 
-- 📱 WhatsApp: [01786469884](https://wa.me/8801786469884)
-- 🌐 Portfolio: [nijamhossen.vercel.app](https://nijamhossen.vercel.app)
-- 📘 Facebook: [Nijam Hossen](https://www.facebook.com/Nijam237112)
-- 💼 LinkedIn: [MD Nijam Hossen](https://www.linkedin.com/in/md-nijam-hossen-789081264/)
-- ⭐ GitHub: [NH-Nijam](https://github.com/NH-Nijam)
+\<div align="center">
+
+\<a href="[https://www.facebook.com/Nijam237112](https://www.facebook.com/Nijam237112)"> \<img src="[https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/md-nijam-hossen-789081264/](https://www.linkedin.com/in/md-nijam-hossen-789081264/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://wa.me/8801786469884](https://wa.me/8801786469884)"> \<img src="[https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)"/> \</a> \<a href="[https://nijamhossen.vercel.app](https://nijamhossen.vercel.app)"> \<img src="[https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge\&logo=vercel\&logoColor=white)"/> \</a>
+
+\<br/>\<br/>
+
+**📧 Open to professional collaborations and web development opportunities.**
+
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-## ⭐ Thanks for Visiting My GitHub Profile!
+### ⭐ Thanks for visiting my GitHub profile!
 
-### 💙 Follow me and explore my projects!
+**Let's build something amazing together.**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:7209B7,50:3A0CA3,100:00B4D8"/>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:7209B7,50:3A0CA3,100:00B4D8](https://capsule-render.vercel.app/api?type=waving\&height=120\&section=footer\&color=0:7209B7,50:3A0CA3,100:00B4D8)"/>
 
-</div>
+\</div>
